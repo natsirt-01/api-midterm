@@ -17,7 +17,6 @@ import {
   TableHeader,
   TableRow,
 } from "~/components/ui/table";
-import { Badge } from "~/components/ui/badge";
 import { Separator } from "~/components/ui/separator";
 
 export default function KeysPage() {
@@ -77,7 +76,7 @@ export default function KeysPage() {
               <CopyButton value={sampleApiKey} />
             </div>
             <p className="text-purple-700 mt-2 text-xs">
-              ⚠️ Save this key securely. You won't be able to see it again.
+              ⚠️ Save this key securely. You won&apos;s be able to see it again.
             </p>
           </div>
         </CardContent>
